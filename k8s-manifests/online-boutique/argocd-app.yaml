@@ -8,7 +8,9 @@ spec:
   source:
     repoURL: https://github.com/GoogleCloudPlatform/microservices-demo
     targetRevision: main
-    path: kubernetes-manifests
+    path: release
+    directory:
+      include: kubernetes-manifests.yaml
   destination:
     server: https://kubernetes.default.svc
     namespace: default
