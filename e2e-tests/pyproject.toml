@@ -1,0 +1,16 @@
+[project]
+name = "k8s-e2e-tests"
+version = "0.1.0"
+description = "E2E tests for Kubernetes cluster health verification"
+requires-python = ">=3.9"
+dependencies = [
+    "pytest>=7.0.0",
+    "kubernetes>=28.1.0",
+    "pyyaml>=6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v"
